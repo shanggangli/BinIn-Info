@@ -28,7 +28,7 @@ Once GitHub Pages is enabled on `main` / `/ (root)`:
 
 Need help, found a bug, or have feedback?
 
-- **Email**: [1131270314@qq.com](mailto:1131270314@qq.com)
+- **Email**: [sgangx@163.com](mailto:sgangx@163.com)
 - **Issue Tracker**: https://github.com/shanggangli/BinIn-Info/issues
 
 When reporting an issue, please include your iPhone model, iOS version, the scene name, and a brief description (or screenshot) of what happened.
