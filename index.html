@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BIN IT! — 3D Waste-Sorting & Tossing Game for iPhone</title>
+  <meta name="description" content="BIN IT! is a tactile 3D waste-sorting and tossing game for iPhone featuring 23 handcrafted 3D scenes, 1,472 physics-verified layouts, streak hearts, and offline play." />
+  <link rel="icon" type="image/png" href="assets/app-icon.png" />
+  <link rel="apple-touch-icon" href="assets/app-icon.png" />
+  <meta property="og:title" content="BIN IT! — 3D Waste-Sorting & Tossing Game" />
+  <meta property="og:description" content="Pull back, chain heart streaks, and sort trash across 23 handcrafted 3D scenes and 1,472 physics-verified layouts." />
+  <meta property="og:image" content="assets/hero.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" data-keep-lang>
+        <img src="assets/app-icon.png" alt="BIN IT App Icon" />
+        <span data-i18n="brandName">BIN IT!</span>
+      </a>
+      <div class="nav-wrap">
+        <nav class="nav-links" aria-label="Main Navigation">
+          <a href="index.html" aria-current="page" data-keep-lang data-i18n="navHome">Overview</a>
+          <a href="support.html" data-keep-lang data-i18n="navSupport">Support</a>
+          <a href="privacy.html" data-keep-lang data-i18n="navPrivacy">Privacy</a>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button class="lang-btn active" type="button" data-lang="en">EN</button>
+          <button class="lang-btn" type="button" data-lang="zh-Hans">简中</button>
+          <button class="lang-btn" type="button" data-lang="zh-Hant">繁中</button>
+          <button class="lang-btn" type="button" data-lang="ja">日本語</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <div class="hero-top">
+          <img class="hero-icon" src="assets/app-icon.png" alt="BIN IT App Icon" />
+          <h1 data-i18n="heroTitle">BIN IT!</h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            Pull back, read the arc, and toss everyday and themed items into the right bin across 23 handcrafted 3D scenes—powered by real physics and 1,472 verified layouts.
+          </p>
+          <div class="badges">
+            <span class="badge" data-i18n="badgePlatform">iPhone · iOS 18+</span>
+            <span class="badge" data-i18n="badgeMaps">23 Handcrafted 3D Maps</span>
+            <span class="badge" data-i18n="badgeLayouts">1,472 Physics Layouts</span>
+            <span class="badge" data-i18n="badgeOffline">Offline &amp; Ad-Free</span>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="support.html" data-keep-lang data-i18n="ctaSupport">Support &amp; FAQ</a>
+            <a class="btn btn-secondary" href="privacy.html" data-keep-lang data-i18n="ctaPrivacy">Privacy Policy</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/hero.jpg" alt="BIN IT 3D Waste-Sorting Tossing Illustration" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title" data-i18n="featuresTitle">Why You’ll Love Playing</h2>
+      <p class="section-desc" data-i18n="featuresDesc">Built natively with SwiftUI and RealityKit for crisp 3D physics, tactile feedback, and relaxing short sessions.</p>
+      <div class="grid">
+        <article class="card">
+          <div class="card-emoji" aria-hidden="true">🎯</div>
+          <h3 data-i18n="f1Title">Pull, Aim &amp; Bank It In</h3>
+          <p data-i18n="f1Body">Hold any item, drag back to control power, preview the throw arc, and release. Bank shots off the rim into the right bin count too.</p>
+        </article>
+        <article class="card">
+          <div class="card-emoji" aria-hidden="true">🎥</div>
+          <h3 data-i18n="f2Title">Free Multitouch 3D Camera</h3>
+          <p data-i18n="f2Body">Orbit 360° and tilt with 1–2 fingers, pinch to zoom in on the bins, or even rotate the view with a second finger while aiming.</p>
+        </article>
+        <article class="card">
+          <div class="card-emoji" aria-hidden="true">❤️</div>
+          <h3 data-i18n="f3Title">Combo Streak Hearts</h3>
+          <p data-i18n="f3Body">Start at +1 heart and chain consecutive accurate throws for +2, +3, and beyond—plus accuracy bonus hearts at 70%, 80%, and 90%+.</p>
+        </article>
+        <article class="card">
+          <div class="card-emoji" aria-hidden="true">🌬️</div>
+          <h3 data-i18n="f4Title">1,472 Verified Layouts</h3>
+          <p data-i18n="f4Body">Bin styles, sizes, orientations, item placements, and subtle airflow presets shift each round so every cleanup feels fresh.</p>
+        </article>
+        <article class="card">
+          <div class="card-emoji" aria-hidden="true">🖼️</div>
+          <h3 data-i18n="f5Title">Shareable Scene Posters</h3>
+          <p data-i18n="f5Body">Clear a round to inspect your stats and generate a clean snapshot poster of the finished 3D scene to save or share.</p>
+        </article>
+        <article class="card">
+          <div class="card-emoji" aria-hidden="true">🎧</div>
+          <h3 data-i18n="f6Title">Cozy Soundscapes &amp; Haptics</h3>
+          <p data-i18n="f6Body">Relax with scene-specific ambient loops, crisp throw SFX, and tuned haptics—each independently toggleable, playable completely offline.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <h2 class="section-title" data-i18n="worldsTitle">23 Handcrafted 3D Worlds</h2>
+        <p class="section-desc" data-i18n="worldsDesc">From everyday offices and rooftops to 9 scenic wonderlands featuring custom themed bins and playful scene-matched items.</p>
+
+        <h3 data-i18n="scenicHeading">9 Scenic Wonderlands</h3>
+        <div class="pill-group" data-i18n-html="scenicList">
+          <span class="pill pill-accent">Polar Snowfield</span>
+          <span class="pill pill-accent">Boiling Caldera</span>
+          <span class="pill pill-accent">Spring Blossom Meadow</span>
+          <span class="pill pill-accent">Summer Coconut Beach</span>
+          <span class="pill pill-accent">Maple Canyon Waterfall</span>
+          <span class="pill pill-accent">Desert Oasis Ruins</span>
+          <span class="pill pill-accent">Cloud-Sea Windmill Pasture</span>
+          <span class="pill pill-accent">Aurora Frozen Lake Camp</span>
+          <span class="pill pill-accent">Bamboo Hot-Spring Sanctuary</span>
+        </div>
+
+        <h3 style="margin-top: 22px;" data-i18n="urbanHeading">14 Urban Everyday Scenes</h3>
+        <div class="pill-group" data-i18n-html="urbanList">
+          <span class="pill">Desk Cleanup</span>
+          <span class="pill">Break Room</span>
+          <span class="pill">After the Meeting</span>
+          <span class="pill">Window Desk</span>
+          <span class="pill">Copy Room Hallway</span>
+          <span class="pill">Sunny Terrace</span>
+          <span class="pill">Rainy Back Door</span>
+          <span class="pill">Supply Room</span>
+          <span class="pill">Frosty Carport</span>
+          <span class="pill">Rooftop at Dusk</span>
+          <span class="pill">Archive Room</span>
+          <span class="pill">Café Courtyard</span>
+          <span class="pill">Rainy Loading Bay</span>
+          <span class="pill">Sky Garden at Sunrise</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footerCopy">© 2026 Shanggang Li. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="support.html" data-keep-lang data-i18n="navSupport">Support</a>
+        <a href="privacy.html" data-keep-lang data-i18n="navPrivacy">Privacy Policy</a>
+        <a href="https://github.com/shanggangli/BinIn-Info/issues" target="_blank" rel="noopener" data-i18n="footerIssues">Report an Issue</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.BINIT_I18N = {
+      en: {
+        _title: "BIN IT! — 3D Waste-Sorting & Tossing Game for iPhone",
+        brandName: "BIN IT!",
+        navHome: "Overview",
+        navSupport: "Support",
+        navPrivacy: "Privacy",
+        heroTitle: "BIN IT!",
+        heroSubtitle: "Pull back, read the arc, and toss everyday and themed items into the right bin across 23 handcrafted 3D scenes—powered by real physics and 1,472 verified layouts.",
+        badgePlatform: "iPhone · iOS 18+",
+        badgeMaps: "23 Handcrafted 3D Maps",
+        badgeLayouts: "1,472 Physics Layouts",
+        badgeOffline: "Offline & Ad-Free",
+        ctaSupport: "Support & FAQ",
+        ctaPrivacy: "Privacy Policy",
+        featuresTitle: "Why You’ll Love Playing",
+        featuresDesc: "Built natively with SwiftUI and RealityKit for crisp 3D physics, tactile feedback, and relaxing short sessions.",
+        f1Title: "Pull, Aim & Bank It In",
+        f1Body: "Hold any item, drag back to control power, preview the throw arc, and release. Bank shots off the rim into the right bin count too.",
+        f2Title: "Free Multitouch 3D Camera",
+        f2Body: "Orbit 360° and tilt with 1–2 fingers, pinch to zoom in on the bins, or even rotate the view with a second finger while aiming.",
+        f3Title: "Combo Streak Hearts",
+        f3Body: "Start at +1 heart and chain consecutive accurate throws for +2, +3, and beyond—plus accuracy bonus hearts at 70%, 80%, and 90%+.",
+        f4Title: "1,472 Verified Layouts",
+        f4Body: "Bin styles, sizes, orientations, item placements, and subtle airflow presets shift each round so every cleanup feels fresh.",
+        f5Title: "Shareable Scene Posters",
+        f5Body: "Clear a round to inspect your stats and generate a clean snapshot poster of the finished 3D scene to save or share.",
+        f6Title: "Cozy Soundscapes & Haptics",
+        f6Body: "Relax with scene-specific ambient loops, crisp throw SFX, and tuned haptics—each independently toggleable, playable completely offline.",
+        worldsTitle: "23 Handcrafted 3D Worlds",
+        worldsDesc: "From everyday offices and rooftops to 9 scenic wonderlands featuring custom themed bins and playful scene-matched items.",
+        scenicHeading: "9 Scenic Wonderlands",
+        scenicList: '<span class="pill pill-accent">Polar Snowfield</span><span class="pill pill-accent">Boiling Caldera</span><span class="pill pill-accent">Spring Blossom Meadow</span><span class="pill pill-accent">Summer Coconut Beach</span><span class="pill pill-accent">Maple Canyon Waterfall</span><span class="pill pill-accent">Desert Oasis Ruins</span><span class="pill pill-accent">Cloud-Sea Windmill Pasture</span><span class="pill pill-accent">Aurora Frozen Lake Camp</span><span class="pill pill-accent">Bamboo Hot-Spring Sanctuary</span>',
+        urbanHeading: "14 Urban Everyday Scenes",
+        urbanList: '<span class="pill">Desk Cleanup</span><span class="pill">Break Room</span><span class="pill">After the Meeting</span><span class="pill">Window Desk</span><span class="pill">Copy Room Hallway</span><span class="pill">Sunny Terrace</span><span class="pill">Rainy Back Door</span><span class="pill">Supply Room</span><span class="pill">Frosty Carport</span><span class="pill">Rooftop at Dusk</span><span class="pill">Archive Room</span><span class="pill">Café Courtyard</span><span class="pill">Rainy Loading Bay</span><span class="pill">Sky Garden at Sunrise</span>',
+        footerCopy: "© 2026 Shanggang Li. All rights reserved.",
+        footerIssues: "Report an Issue"
+      },
+      "zh-Hans": {
+        _title: "扔垃圾 (BIN IT!) — iPhone 3D 垃圾分类投掷游戏",
+        brandName: "扔垃圾 · BIN IT!",
+        navHome: "游戏介绍",
+        navSupport: "技术支持",
+        navPrivacy: "隐私政策",
+        heroTitle: "扔垃圾 · BIN IT!",
+        heroSubtitle: "拉拽蓄力、预判抛物线，在 23 张手工打造的 3D 场景与 1,472 组物理验证布局中精准分类投掷，畅享解压又讲究手感的 3D 投篮体验。",
+        badgePlatform: "iPhone · iOS 18+",
+        badgeMaps: "23 张 3D 地图",
+        badgeLayouts: "1,472 组物理布局",
+        badgeOffline: "离线单机 · 无广告",
+        ctaSupport: "帮助与技术支持",
+        ctaPrivacy: "查看隐私政策",
+        featuresTitle: "核心亮点",
+        featuresDesc: "基于 SwiftUI 与 RealityKit 原生打造，真实 3D 物理碰撞与清脆手感，随时来一局轻松解压。",
+        f1Title: "拖拽蓄力，擦框入桶",
+        f1Body: "按住地面或桌面垃圾反方向拉拽，松手前实时预览抛物线轨迹；擦过桶沿落入正确分类桶同样算中。",
+        f2Title: "多指自由 3D 镜头",
+        f2Body: "单/双指拖动 360° 环绕与俯仰，双指捏合缩放，拉拽瞄准时还可用另一根手指同步调整视角。",
+        f3Title: "连击爱心与命中加成",
+        f3Body: "首次投中 +1 爱心，连续投中依次 +2、+3 递增；结算命中率达 70%、80%、90% 以上再获额外爱心。",
+        f4Title: "1,472 组物理验证布局",
+        f4Body: "垃圾摆位、桶型款式、朝向大小与气流预设每局变化，保证每一轮都有新鲜手感。",
+        f5Title: "完赛场景成绩海报",
+        f5Body: "清完本轮即可查看用时与准确率，一键生成当前 3D 完赛场景的专属海报并保存或分享。",
+        f6Title: "沉浸环境音与触觉",
+        f6Body: "专属场景环境氛围音、清脆投掷音效与触觉反馈均可独立开关，离线畅玩、进度本地保存。",
+        worldsTitle: "23 张 3D 主题场景",
+        worldsDesc: "涵盖 14 张都市日常地图与 9 张奇境自然风光地图，风光场景配有专属主题桶与趣味垃圾造型。",
+        scenicHeading: "9 张奇境自然风光",
+        scenicList: '<span class="pill pill-accent">极地雪原</span><span class="pill pill-accent">沸腾火山口</span><span class="pill pill-accent">春日繁花原野</span><span class="pill pill-accent">盛夏椰林海滩</span><span class="pill pill-accent">红叶峡谷瀑布</span><span class="pill pill-accent">沙漠绿洲遗迹</span><span class="pill pill-accent">云海风车牧场</span><span class="pill pill-accent">极光冰湖营地</span><span class="pill pill-accent">竹林温泉秘境</span>',
+        urbanHeading: "14 张都市日常场景",
+        urbanList: '<span class="pill">工位收桌</span><span class="pill">茶水间</span><span class="pill">散会之后</span><span class="pill">窗边工位</span><span class="pill">复印间走廊</span><span class="pill">晴天午休露台</span><span class="pill">雨天后门</span><span class="pill">物资库</span><span class="pill">霜天停车棚</span><span class="pill">黄昏屋顶</span><span class="pill">档案室</span><span class="pill">咖啡庭院</span><span class="pill">雨夜装卸棚</span><span class="pill">日出空中花园</span>',
+        footerCopy: "© 2026 Shanggang Li. 保留所有权利。",
+        footerIssues: "提交问题反馈"
+      },
+      "zh-Hant": {
+        _title: "扔垃圾 (BIN IT!) — iPhone 3D 垃圾分類投擲遊戲",
+        brandName: "扔垃圾 · BIN IT!",
+        navHome: "遊戲介紹",
+        navSupport: "技術支援",
+        navPrivacy: "隱私權政策",
+        heroTitle: "扔垃圾 · BIN IT!",
+        heroSubtitle: "拉曳蓄力、預判拋物線，在 23 張手工打造的 3D 場景與 1,472 組物理驗證布局中精準分類投擲，暢享舒壓又講究手感的 3D 投籃體驗。",
+        badgePlatform: "iPhone · iOS 18+",
+        badgeMaps: "23 張 3D 地圖",
+        badgeLayouts: "1,472 組物理布局",
+        badgeOffline: "離線單機 · 無廣告",
+        ctaSupport: "幫助與技術支援",
+        ctaPrivacy: "查看隱私權政策",
+        featuresTitle: "核心亮點",
+        featuresDesc: "以 SwiftUI 與 RealityKit 原生打造，真實 3D 物理碰撞與俐落手感，碎片時間隨時開玩。",
+        f1Title: "拖曳蓄力，擦緣入桶",
+        f1Body: "按住地面或桌面垃圾朝反方向拉曳，放手前即時預覽拋物線軌跡；擦過桶緣落入正確分類桶同樣得分。",
+        f2Title: "多指自由 3D 鏡頭",
+        f2Body: "單指或雙指拖曳 360° 環繞與俯仰、雙指捏合縮放，瞄準同時也可用另一指旋轉視角。",
+        f3Title: "連擊愛心與命中加成",
+        f3Body: "首次投中 +1 愛心，連續投中依序 +2、+3 遞增；結算準確率達 70%、80%、90% 以上再獲額外愛心。",
+        f4Title: "1,472 組物理驗證布局",
+        f4Body: "垃圾擺位、桶身款式、朝向大小與氣流預設每局變化，讓每一輪都有全新手感。",
+        f5Title: "完賽場景成績海報",
+        f5Body: "清完本輪即可查看用時與準確率，一鍵產生當前 3D 完賽場景的專屬海報保存或分享。",
+        f6Title: "沉浸環境音與觸覺",
+        f6Body: "專屬場景環境音、俐落投擲音效與觸覺回饋皆可獨立開關，支援離線遊玩、進度存於本機。",
+        worldsTitle: "23 張 3D 主題場景",
+        worldsDesc: "涵蓋 14 張都市日常地圖與 9 張奇境自然風光地圖，風光場景配有專屬主題桶與趣味垃圾造型。",
+        scenicHeading: "9 張奇境自然風光",
+        scenicList: '<span class="pill pill-accent">極地雪原</span><span class="pill pill-accent">沸騰火山口</span><span class="pill pill-accent">春日繁花原野</span><span class="pill pill-accent">盛夏椰林海灘</span><span class="pill pill-accent">紅葉峽谷瀑布</span><span class="pill pill-accent">沙漠綠洲遺跡</span><span class="pill pill-accent">雲海風車牧場</span><span class="pill pill-accent">極光冰湖營地</span><span class="pill pill-accent">竹林溫泉秘境</span>',
+        urbanHeading: "14 張都市日常場景",
+        urbanList: '<span class="pill">辦公桌整理</span><span class="pill">茶水間</span><span class="pill">散會之後</span><span class="pill">窗邊辦公桌</span><span class="pill">影印室走廊</span><span class="pill">晴日午休露臺</span><span class="pill">雨天後門</span><span class="pill">物資庫</span><span class="pill">結霜的停車棚</span><span class="pill">黃昏屋頂</span><span class="pill">檔案室</span><span class="pill">咖啡庭院</span><span class="pill">雨夜裝卸棚</span><span class="pill">日出空中花園</span>',
+        footerCopy: "© 2026 Shanggang Li. 保留所有權利。",
+        footerIssues: "提交問題回饋"
+      },
+      ja: {
+        _title: "BIN IT! — iPhone向け 3D ゴミ分別スローゲーム",
+        brandName: "BIN IT!",
+        navHome: "ゲーム紹介",
+        navSupport: "サポート",
+        navPrivacy: "プライバシー",
+        heroTitle: "BIN IT!",
+        heroSubtitle: "引っ張って狙い、連続ヒットでハート量産！都市と絶景の全23ステージ・1,472通りの物理検証済みレイアウトで、心地よい3Dゴミ分別スローを楽しもう。",
+        badgePlatform: "iPhone · iOS 18+",
+        badgeMaps: "全23の3Dステージ",
+        badgeLayouts: "1,472通りの物理配置",
+        badgeOffline: "オフライン・広告なし",
+        ctaSupport: "サポート＆FAQ",
+        ctaPrivacy: "プライバシーポリシー",
+        featuresTitle: "ゲームの特長",
+        featuresDesc: "SwiftUI と RealityKit でネイティブに構築。リアルな3D物理挙動と心地よい手応えを、すき間時間に楽しめます。",
+        f1Title: "引っ張って放つ直感操作",
+        f1Body: "ゴミを押さえて逆方向に引き、予測軌道を見ながら指を離すだけ。フチに当たってから入っても成功になります。",
+        f2Title: "自由なマルチタッチ3Dカメラ",
+        f2Body: "1〜2本指で360°回転＆チルト、ピンチでズーム。狙いながら別の指で視点を回すことも可能です。",
+        f3Title: "連続コンボでハート獲得",
+        f3Body: "1投目は+1、連続ヒットで+2、+3…と獲得ハートがアップ。命中率70%・80%・90%以上でボーナスも獲得できます。",
+        f4Title: "1,472通りの検証済みレイアウト",
+        f4Body: "ゴミ箱の形・サイズ・向き・配置や気流がラウンドごとに変化し、毎回新鮮なスローを楽しめます。",
+        f5Title: "クリアポスターをシェア",
+        f5Body: "ステージをクリアするとタイムや命中率とともに、完走シーンの記念ポスターを生成して保存・共有できます。",
+        f6Title: "環境音＆ハプティクス",
+        f6Body: "ステージごとの環境音、効果音、触覚フィードバックを個別にオン／オフ可能。オフラインでも遊べます。",
+        worldsTitle: "全23の3Dステージ",
+        worldsDesc: "日常のオフィスや屋上14ステージに加え、専用テーマゴミ箱とユニークなゴミが登場する絶景9ステージを収録。",
+        scenicHeading: "絶景ネイチャー 9ステージ",
+        scenicList: '<span class="pill pill-accent">極地の雪原</span><span class="pill pill-accent">煮えたぎる火口</span><span class="pill pill-accent">春の花咲く原野</span><span class="pill pill-accent">真夏のヤシの浜辺</span><span class="pill pill-accent">紅葉渓谷の滝</span><span class="pill pill-accent">砂漠オアシスの遺跡</span><span class="pill pill-accent">雲海の風車牧場</span><span class="pill pill-accent">オーロラ氷湖キャンプ</span><span class="pill pill-accent">竹林の秘湯</span>',
+        urbanHeading: "都市の日常 14ステージ",
+        urbanList: '<span class="pill">デスクの片づけ</span><span class="pill">休憩室</span><span class="pill">会議のあと</span><span class="pill">窓際のデスク</span><span class="pill">コピー室前の廊下</span><span class="pill">晴れた昼休みのテラス</span><span class="pill">雨の日の裏口</span><span class="pill">備品倉庫</span><span class="pill">霜の降りた駐車場</span><span class="pill">夕暮れの屋上</span><span class="pill">資料保管室</span><span class="pill">カフェの中庭</span><span class="pill">雨の夜の荷さばき場</span><span class="pill">日の出の空中庭園</span>',
+        footerCopy: "© 2026 Shanggang Li. All rights reserved.",
+        footerIssues: "不具合を報告"
+      }
+    };
+  </script>
+  <script src="i18n.js"></script>
+</body>
+</html>
